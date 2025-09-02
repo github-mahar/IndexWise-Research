@@ -1,0 +1,9 @@
+{
+  "dependencies": {
+    "@tailwindcss/cli": "^4.1.12",
+    "vite": "^7.1.4"
+  },
+  "devDependencies": {
+    "tailwindcss": "^4.1.12"
+  }
+}
